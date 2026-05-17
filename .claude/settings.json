@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sS \"https://api.github.com/users/yashbarapatre/repos?per_page=100&sort=updated\")",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); [print\\(json.dumps\\({k:r.get\\(k\\) for k in ['name','description','language','stargazers_count','forks_count','size','fork','archived','homepage','topics','html_url','updated_at','pushed_at']}, indent=0\\)\\) for r in data]\")",
+      "Bash(curl -sS \"https://raw.githubusercontent.com/yashbarapatre/census-chat/main/README.md\")",
+      "Bash(curl -sS \"https://raw.githubusercontent.com/yashbarapatre/Text-classification/master/README.md\")",
+      "Bash(curl -sS \"https://raw.githubusercontent.com/yashbarapatre/AIMazeRunner/master/README.md\")"
+    ]
+  }
+}
